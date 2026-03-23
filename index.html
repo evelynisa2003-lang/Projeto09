@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>09</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/stle.css" />
+  </head>
+  <body>
+    <div class="bg-element bg-1"></div>
+    <div class="bg-element bg-2"></div>
+    <div class="bg-element bg-3">✨</div>
+    <div class="card">
+      <div class="cat-container cat" id="cat">
+        <div class="heart-bubble"></div>
+        <div class="tear"></div>
+        <svg class="cat-svg" viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+   
+          <ellipse cx="100" cy="140" rx="60" ry="40" fill="#fff" stroke="#eee" stroke-width="2" />
+  
+          <circle cx="100" cy="90" r="50" fill="#fff" stroke="#eee" stroke-width="2" />
+       
+          <path d="M65 60 L50 20 L90 50 Z" fill="#fff" stroke="#eee" stroke-width="2" />
+          <path d="M135 60 L150 20 L110 50 Z" fill="#fff" stroke="#eee" stroke-width="2" />
+          <path d="M70 58 L60 30 L85 52 Z" fill="#ffccd5" />
+          <path d="M130 58 L140 30 L115 52 Z" fill="#ffccd5" />
+    
+          <circle class="feature cheeks" cx="75" cy="95" r="5" fill="#ffaec9" opacity="0.6" />
+          <circle class="feature cheeks" cx="125" cy="95" r="5" fill="#ffaec9" opacity="0.6" />
+         
+          <g class="feature eye-normal">
+            <circle cx="85" cy="85" r="4" fill="#333" />
+            <circle cx="115" cy="85" r="4" fill="#333" />
+          </g>
+          <g class="feature eye-happy">
+            <path d="M78 85 Q85 80 92 85" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" />
+            <path d="M108 85 Q115 80 122 85" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" />
+          </g>
+          <g class="feature eye-wide">
+            <circle cx="85" cy="85" r="6" fill="#333" />
+            <circle cx="115" cy="85" r="6" fill="#333" />
+            <circle cx="87" cy="83" r="2" fill="white" />
+            <circle cx="117" cy="83" r="2" fill="white" />
+          </g>
+          <path class="feature mouth-normal" d="M95 100 Q100 105 105 100" stroke="#333" stroke-width="2" fill="none" stroke-linecap="round" />
+          <circle class="feature mouth-open" cx="100" cy="103" r="4" fill="#333" />
+       
+          <circle cx="70" cy="140" r="15" fill="#fff" stroke="#eee" />
+          <circle cx="130" cy="140" r="15" fill="#fff" stroke="#eee" />
+        </svg>
+      </div>
+   
+      <div class="step active" id="step1">
+        <h1>Olá Linda! ❤️</h1>
+        <p>Espero que seu dia seja tão bonito quanto seu sorriso...</p>
+        <div class="btn-group">
+          <button class="btn btn-primary" onclick="nextStep(2)">É agora! </button>
+        </div>
+      </div>
+      
